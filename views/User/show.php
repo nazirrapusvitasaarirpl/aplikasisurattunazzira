@@ -1,0 +1,3 @@
+<?php include 'views/component/header.php'; include 'views/component/user/navbar.php'; include 'views/component/user/sidebar.php'; ?>
+<h3>Detail User</h3><table class="table"><tr><th>Nama</th><td><?= $row['nama'] ?></td></tr><tr><th>Email</th><td><?= $row['email'] ?></td></tr><tr><th>Role</th><td><?= $row['role'] ?></td></tr></table>
+<a href="index.php?page=user" class="btn btn-secondary">Kembali</a><?php include 'views/component/user/footer.php'; ?>
